@@ -8,7 +8,7 @@ Sharding-JDBC继dubbox和elastic-job之后，是ddframe系列开源的第三个�
 * `inline表达式中值转换的使用问题调查`
 
 目前的inline表达式中使用的shardingValue比如使用明确的转型方法确定真实类型。例如： id.longValue() % 10
-希望调研下，直接使用原始类型（如：id % 10），但如果id要转型的话，需要自行使用java语法转型（如：Long.parseLong(id) % 10）
+希望调研下，直接使用原始类型（如：id % 10），但如果id要转型的话(比如此时id为double，String等其他类型)，需要自行使用java语法转型（如：Long.parseLong(id) % 10）
 
 目前的两种做法，哪种更合适，希望大家发表投票和建议。
 
