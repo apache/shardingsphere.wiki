@@ -1,1 +1,0 @@
-代码使用了LOMBOK工具，需要在ECLIPSE中集成LOMBOK，具体内容参考“https://my.oschina.net/darkness/blog/510808”。
