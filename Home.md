@@ -20,7 +20,7 @@ Sharding-JDBC继dubbox和elastic-job之后，是ddframe系列开源的第三个�
 
 方式1票数：0
 
-方式2票数：1
+方式2票数：20
 
 讨论区：
 
