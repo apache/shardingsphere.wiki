@@ -1,5 +1,3 @@
-# Welcome!
-     
 First off, thank you for your contribution! 🎉🚀💯
 
 Please check out the [Apache Code of Conduct](https://www.apache.org/foundation/policies/conduct.html) to find out more about the Apache Way and our [Get Involved resource](https://shardingsphere.apache.org/community/en/contribute/) for a quick start guide.
