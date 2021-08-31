@@ -1,5 +1,3 @@
-# How to Set Up Your Dev Environment
-
 The [following guide](https://shardingsphere.apache.org/community/en/contribute/establish-project/) helps you to set up the developing environment for ShardingSphere. 
 
 Inside you’ll find everything you need for your software environment setup with examples, including: 
