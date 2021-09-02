@@ -45,5 +45,14 @@ Inside you’ll find everything you need for your software environment setup wit
 Once done, your ShardingSphere environment will be set, and you’ll be able to participate in the project’s community building. 
 
 
+# Guide
 
-Feel free to check the [Contributor’s Guide](https://shardingsphere.apache.org/community/en/contribute/contributor/) too for more info on Developer Flow and how to submit an Issue.
+- New Contributor Guide: Feel free to check the [Contributor’s Guide](https://shardingsphere.apache.org/community/en/contribute/contributor/) too for more info on Developer Flow and quickly learn how to contribute.
+
+- Committer Guide: We follows the Apache Community’s process on accepting a [new committer](https://shardingsphere.apache.org/community/en/contribute/committer/). Active contributors will be invited by ShardingSphere PMC and Committers to join them in becoming a Committer or PMC.
+
+# News
+- [2021/09/2] ShardingSphere's Founder & PMC Liang Zhang and ShardingSphere PMC Juan Pan will be speaking at OpenInfra Days Asia on Sep. 11, 2021. [Registration is free](https://hopin.com/events/openinfra-days-asia-2021)
+- [2021/08/30] ApacheCon Asia presentations on from our committers and our ElasticJob sub-project are now available on the Apache Software Foundation YouTube channel in the [Big Data section](https://www.youtube.com/c/TheApacheFoundation/playlists?app=desktop&view=50&sort=dd&shelf_id=2)
+- [2021/08/20] ShardingSphere's Founder & PMC Chair Liang Zhang discusses the future of Open Source, databases, and cloud native at the [AWS Cloud Summit Shanghai](https://www.youtube.com/watch?v=wr_JF07Pxdo)
+- [2021/08/2019] The video of Apache ShardingSphere Ecosystem Intro presentation at the AWS Cloud Summit Shanghai by our PMC Trista [is online!](https://www.youtube.com/watch?v=pfdA3p6T8l8)
