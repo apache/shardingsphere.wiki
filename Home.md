@@ -14,7 +14,7 @@ Contributions can be made in many ways:
 
 - Remind the authors to provide a demo if they are reporting for a bug
 
-- Try to reproduce the problem as describe in the issues
+- Try to reproduce the problem as described in the issues
 
 2. Make pull requests to fix bugs or implement new features
 
