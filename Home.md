@@ -49,7 +49,7 @@ Once done, your ShardingSphere environment will be set, and you’ll be able to 
 
 - New Contributor Guide: Feel free to check the [Contributor’s Guide](https://shardingsphere.apache.org/community/en/contribute/contributor/) too for more info on Developer Flow and quickly learn how to contribute.
 
-- Committer Guide: We follows the Apache Community’s process on accepting a [new committer](https://shardingsphere.apache.org/community/en/contribute/committer/). Active contributors will be invited by ShardingSphere PMC and Committers to join them in becoming a Committer or PMC.
+- Committer Guide: We follow the Apache Community’s process on accepting a [new committer](https://shardingsphere.apache.org/community/en/contribute/committer/). Active contributors will be invited by ShardingSphere PMCs and Committers to join them in becoming a Committer or PMC.
 
 # News
 - [2021/09/2] ShardingSphere's Founder & PMC Liang Zhang and ShardingSphere PMC Juan Pan will be speaking at OpenInfra Days Asia on Sep. 11, 2021. [Registration is free](https://hopin.com/events/openinfra-days-asia-2021)
