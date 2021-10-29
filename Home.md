@@ -57,6 +57,11 @@ Once done, your ShardingSphere environment will be set, and you’ll be able to 
 ./mvnw clean install -Prelease
 ```
 
+Or a faster way:
+```bash
+./mvnw clean install -DskipTests -Prelease -T1C -Djacoco.skip=true -Dcheckstyle.skip=true -Drat.skip=true -Dmaven.javadoc.skip=true -B
+```
+
 Artifact:
 
 ```
