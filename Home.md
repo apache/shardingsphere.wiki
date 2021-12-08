@@ -62,6 +62,11 @@ Or a faster way:
 ./mvnw clean install -Prelease -T1C -DskipTests -Djacoco.skip=true -Dcheckstyle.skip=true -Drat.skip=true -Dmaven.javadoc.skip=true -B
 ```
 
+Or if you need a docker image of ShardingSphere-Proxy:
+```bash
+./mvnw clean install -Prelease,docker -T1C -DskipTests -Djacoco.skip=true -Dcheckstyle.skip=true -Drat.skip=true -Dmaven.javadoc.skip=true -B
+```
+
 Artifact:
 
 ```
