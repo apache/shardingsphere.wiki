@@ -27,7 +27,7 @@ Contributions can be made in many ways:
     
 6.  Spread the word! Tweet or engage with [@ShardingSphere](https://twitter.com/ShardingSphere) on Twitter
     
-7.  Bit of a writer? Consider submitting a piece for publication on the [ShardingSphere Medium](https://shardingsphere.medium.com/) page and [official blog](https://shardingsphere.apache.org/blog/en/material/) and we will feature you on all our media cannels as well
+7.  Bit of a writer? Consider submitting a piece for publication on the [ShardingSphere Medium](https://shardingsphere.medium.com/) page and [official blog](https://shardingsphere.apache.org/blog/en/material/) and we will feature you on all our media channels as well
  
 ## [](#how-to-build)How to Setup Your Dev Environment?   
 
