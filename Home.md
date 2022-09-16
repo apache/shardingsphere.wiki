@@ -31,7 +31,7 @@ Contributions can be made in many ways:
  
 ## [](#how-to-build)How to Setup Your Dev Environment?   
 
-The [following guide](https://shardingsphere.apache.org/community/en/contribute/establish-project/) helps you to set up the developing environment for ShardingSphere.
+The [following guide](https://shardingsphere.apache.org/community/en/involved/contribute/dev-env/) helps you to set up the developing environment for ShardingSphere.
 
 Inside you’ll find everything you need for your software environment setup with examples, including:
 
@@ -45,9 +45,9 @@ Once done, your ShardingSphere environment will be set, and you’ll be able to 
 
 ## [](#Guide)Guide
 
-*   New Contributor Guide: Feel free to check the [Contributor’s Guide](https://shardingsphere.apache.org/community/en/contribute/contributor/) too for more info on Developer Flow and quickly learn how to contribute.
+*   New Contributor Guide: Feel free to check the [Contributor’s Guide](https://shardingsphere.apache.org/community/en/involved/contribute/contributor/) too for more info on Developer Flow and quickly learn how to contribute.
     
-*   Committer Guide: We follow the Apache Community’s process on accepting a [new committer](https://shardingsphere.apache.org/community/en/contribute/committer/). Active contributors will be invited by ShardingSphere PMCs and Committers to join them in becoming a Committer or PMC.
+*   Committer Guide: We follow the Apache Community’s process on accepting a [new committer](https://shardingsphere.apache.org/community/en/involved/committer/). Active contributors will be invited by ShardingSphere PMCs and Committers to join them in becoming a Committer or PMC.
 
 ## [](#how-to-Build)How to Build
 
