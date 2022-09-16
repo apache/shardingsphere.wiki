@@ -10,4 +10,4 @@ Inside you’ll find everything you need for your software environment setup wit
 
 Once done, your ShardingSphere environment will be set, and you’ll be able to participate in the project’s community building. 
 
-Feel free to check the [Contributor’s Guide](https://shardingsphere.apache.org/community/en/contribute/contributor/) too for more info on Developer Flow and how to submit an Issue.
+Feel free to check the [Contributor’s Guide](https://shardingsphere.apache.org/community/en/involved/contribute/contributor/) too for more info on Developer Flow and how to submit an Issue.
