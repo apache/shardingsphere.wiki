@@ -54,7 +54,7 @@ Once done, your ShardingSphere environment will be set, and you’ll be able to 
 ### Build Apache ShardingSphere
 
 ```bash
-./mvnw clean install -Prelease
+./mvnw clean install -Prelease -T1C
 ```
 
 Or a faster way:
