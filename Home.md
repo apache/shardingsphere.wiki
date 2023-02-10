@@ -35,7 +35,7 @@ The [following guide](https://shardingsphere.apache.org/community/en/involved/co
 
 Inside you’ll find everything you need for your software environment setup with examples, including:
 
-1.  JDK Installation
+1.  JDK 11 or higher Installation
 2.  Environment Variable Set Up
 3.  IDEA Download and Install
 4.  IDEA Clone Code
