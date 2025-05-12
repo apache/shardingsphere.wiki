@@ -67,6 +67,41 @@ Or if you need a docker image of ShardingSphere-Proxy:
 ./mvnw clean install -Prelease,docker -T1C -DskipTests -Djacoco.skip=true -Dcheckstyle.skip=true -Drat.skip=true -Dmaven.javadoc.skip=true -B
 ```
 
+### Optional Modules
+
+Due to the different dependencies of various database types, component conflicts often occur.
+
+We have decided to package and compile the database types as optional independent modules, `default-dep` is the default profile.
+
+When compiling artifacts that require the use of the default database type, please use the following command:
+
+```shell
+./mvnw clean install -B -Prelease,default-dep -DskipTests
+```
+
+When compiling artifacts that require different database types, please use the following command:
+
+```shell
+./mvnw clean install -B -Prelease,db-xxx1,db-xxx2 -DskipTests
+```
+
+Supported database types in profile list:
+
+| Profile       | Database types                                 |
+|---------------|------------------------------------------------|
+| default-dep   | PostgreSQL、MySQL、Oracle、SQLServer、openGauss |
+| db-postgresql | PostgreSQL                                     |
+| db-mysql      | MySQL                                          |
+| db-oracle     | Oracle                                         |
+| db-sqlserver  | SQLServer                                      |
+| db-opengauss  | openGauss                                      |
+| db-firebird   | FireBird                                       |
+| db-hive       | Hive                                           |
+| db-presto     | Presto                                         |
+| db-clickhouse | ClickHouse                                     |
+| db-doris      | Doris                                          |
+| db-mariadb    | MariaDB                                        |
+
 Artifact:
 
 ```
