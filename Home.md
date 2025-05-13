@@ -116,8 +116,8 @@ Supported database types in profile list:
 | mode-repo-zookeeper | ZooKeeper             |
 | mode-repo-etcd      | ETCD                  |
 
-Profile defined a default profile which name is `default-dep`，
-It provides database types for PostgreSQL, MySQL, Oracle, SQLServer, openGauss, 
+Profile defined a default profile which name is `default-dep`,
+It provides database types for PostgreSQL, MySQL, Oracle, SQLServer, openGauss;
 and registry center types for JDBC, ZooKeeper, ETCD.
 
 Artifact:
