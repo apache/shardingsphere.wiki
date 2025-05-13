@@ -102,6 +102,24 @@ Supported database types in profile list:
 | db-doris      | Doris                                          |
 | db-mariadb    | MariaDB                                        |
 
+When compiling artifacts that require different registry center types, please use the following command:
+
+```shell
+./mvnw clean install -B -Prelease,mode-repo-xxx -DskipTests
+```
+
+Supported database types in profile list:
+
+| Profile             | Registry center types |
+|---------------------|-----------------------|
+| mode-repo-jdbc      | JDBC                  |
+| mode-repo-zookeeper | ZooKeeper             |
+| mode-repo-etcd      | ETCD                  |
+
+Profile defined a default profile which name is `default-dep`，
+It provides database types for PostgreSQL, MySQL, Oracle, SQLServer, openGauss, 
+and registry center types for JDBC, ZooKeeper, ETCD.
+
 Artifact:
 
 ```
