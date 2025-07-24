@@ -117,6 +117,18 @@ Supported database types in profile list:
 | mode-repo-zookeeper | ZooKeeper             |
 | mode-repo-etcd      | ETCD                  |
 
+Supported feature types in profile list:：
+
+| Profile                         | feature types       |
+|---------------------------------|---------------------|
+| feature-sharding                | Standard Sharding   |
+| feature-sharding-mysql          | MySQL Sharding      |
+| feature-broadcast               | Broadcast Table     |
+| feature-readwrite-splitting     | Readwrite-Splitting |
+| feature-shadow                  | Shadow Database     |
+| feature-encrypt                 | Encrypt             |
+| feature-mask                    | Mask                |
+
 Profile defined a default profile which name is `default-dep`, 
 It provides database types for PostgreSQL, MySQL, Oracle, SQLServer, openGauss; 
 and registry center types for JDBC, ZooKeeper, ETCD.
