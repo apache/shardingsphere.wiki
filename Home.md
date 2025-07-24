@@ -112,6 +112,7 @@ Supported database types in profile list:
 
 | Profile             | Registry center types |
 |---------------------|-----------------------|
+| mode-repo-memory    | Memory                |
 | mode-repo-jdbc      | JDBC                  |
 | mode-repo-zookeeper | ZooKeeper             |
 | mode-repo-etcd      | ETCD                  |
