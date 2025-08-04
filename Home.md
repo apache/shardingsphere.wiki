@@ -122,7 +122,7 @@ When compiling artifacts that require different registry center types, please us
 ./mvnw clean install -B -P-dev,release,mode-repo-xxx -DskipTests
 ```
 
-Supported database types in profile list:
+Supported registry center types in profile list:
 
 | Profile             | Registry center types |
 |---------------------|-----------------------|
