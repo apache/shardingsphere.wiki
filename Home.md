@@ -76,13 +76,13 @@ We have decided to package and compile the database types as optional independen
 When compiling artifacts that require the use of the default database type, please use the following command:
 
 ```shell
-./mvnw clean install -B -Prelease,default-dep -DskipTests
+./mvnw clean install -B -P-dev,release,default-dep -DskipTests
 ```
 
 When compiling artifacts that require different database types, please use the following command:
 
 ```shell
-./mvnw clean install -B -Prelease,db-xxx1,db-xxx2 -DskipTests
+./mvnw clean install -B -P-dev,release,db-xxx1,db-xxx2 -DskipTests
 ```
 
 Supported database types in profile list:
@@ -105,7 +105,7 @@ Supported database types in profile list:
 When compiling artifacts that require different registry center types, please use the following command:
 
 ```shell
-./mvnw clean install -B -Prelease,mode-repo-xxx -DskipTests
+./mvnw clean install -B -P-dev,release,mode-repo-xxx -DskipTests
 ```
 
 Supported database types in profile list:
@@ -116,6 +116,10 @@ Supported database types in profile list:
 | mode-repo-jdbc      | JDBC                  |
 | mode-repo-zookeeper | ZooKeeper             |
 | mode-repo-etcd      | ETCD                  |
+
+```shell
+./mvnw clean install -B -P-dev,release,feature-xxx1,feature-xxx2 -DskipTests
+```
 
 Supported feature types in profile list:：
 
