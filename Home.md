@@ -139,15 +139,16 @@ When compiling artifacts that require different features, please use the followi
 
 Supported feature types in profile list:：
 
-| Profile                         | feature types       |
-|---------------------------------|---------------------|
-| feature-sharding                | Standard Sharding   |
-| feature-sharding-mysql          | MySQL Sharding      |
-| feature-broadcast               | Broadcast Table     |
-| feature-readwrite-splitting     | Readwrite-Splitting |
-| feature-shadow                  | Shadow Database     |
-| feature-encrypt                 | Encrypt             |
-| feature-mask                    | Mask                |
+| Profile                         | feature types          |
+|---------------------------------|------------------------|
+| feature-database-time-service   | Get date from database |
+| feature-sharding                | Standard Sharding      |
+| feature-sharding-mysql          | MySQL Sharding         |
+| feature-broadcast               | Broadcast Table        |
+| feature-readwrite-splitting     | Readwrite-Splitting    |
+| feature-shadow                  | Shadow Database        |
+| feature-encrypt                 | Encrypt                |
+| feature-mask                    | Mask                   |
 
 Profile defined a default profile which name is `default-dep`, 
 It provides database types for PostgreSQL, MySQL, Oracle, SQLServer, openGauss; 
