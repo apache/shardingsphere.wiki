@@ -102,6 +102,20 @@ Supported database types in profile list:
 | db-doris      | Doris                                          |
 | db-mariadb    | MariaDB                                        |
 
+When compiling artifacts that require different transaction manager types, please use the following command:
+
+```shell
+./mvnw clean install -B -P-dev,release,transaction-xxx -DskipTests
+```
+
+Supported transaction manager types in profile list:
+
+| Profile              | Transaction manager types    |
+|----------------------|------------------------------|
+| transaction-atomikos | Atomikos transaction manager |
+| transaction-narayana | Narayana transaction manager |
+| transaction-seata    | Seata transaction manager    |
+
 When compiling artifacts that require different registry center types, please use the following command:
 
 ```shell
@@ -116,6 +130,8 @@ Supported database types in profile list:
 | mode-repo-jdbc      | JDBC                  |
 | mode-repo-zookeeper | ZooKeeper             |
 | mode-repo-etcd      | ETCD                  |
+
+When compiling artifacts that require different features, please use the following command:
 
 ```shell
 ./mvnw clean install -B -P-dev,release,feature-xxx1,feature-xxx2 -DskipTests
