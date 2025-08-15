@@ -102,6 +102,19 @@ Supported database types in profile list:
 | db-doris      | Doris                                          |
 | db-mariadb    | MariaDB                                        |
 
+When compiling artifacts that require different authority manager types, please use the following command:
+
+```shell
+./mvnw clean install -B -P-dev,release,authority-xxx -DskipTests
+```
+
+Supported authority manager types in profile list:
+
+| Profile            | Authority manager types    |
+|--------------------|----------------------------|
+| authority-simple   | Simple authority manager   |
+| authority-database | Database authority manager |
+
 When compiling artifacts that require different transaction manager types, please use the following command:
 
 ```shell
