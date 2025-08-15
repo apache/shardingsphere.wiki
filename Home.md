@@ -129,6 +129,19 @@ Supported transaction manager types in profile list:
 | transaction-narayana | Narayana transaction manager |
 | transaction-seata    | Seata transaction manager    |
 
+When compiling artifacts that require different SQL translator types, please use the following command:
+
+```shell
+./mvnw clean install -B -P-dev,release,sql-translator-xxx -DskipTests
+```
+
+Supported SQL translator types in profile list:
+
+| Profile               | SQL translator types  |
+|-----------------------|-----------------------|
+| sql-translator-native | Native SQL translator |
+
+
 When compiling artifacts that require different registry center types, please use the following command:
 
 ```shell
